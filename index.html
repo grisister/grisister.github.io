@@ -1,0 +1,1165 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>黄金仓库永久免费_黄金仓库视频资源_黄金仓库片单与更新</title>
+<meta name="description" content="黄金仓库永久免费提供可长期观看的影片与剧集分类整理，涵盖犯罪片、谍战剧、纪录片、经典修复、动画短片与创作者访谈，适合想按类型和片单挑选内容的观众。">
+<meta name="keywords" content="黄金仓库视频资源,黄金仓库片单,犯罪片合集,谍战剧推荐,经典电影修复">
+<style>
+:root{
+  --bg:#0d0f14;
+  --bg-soft:#141821;
+  --panel:#1a1f2b;
+  --panel-2:#212736;
+  --gold:#e8b64c;
+  --gold-soft:#f5d78a;
+  --gold-deep:#a97c1f;
+  --text:#eef1f6;
+  --text-dim:#a9b2c3;
+  --text-mute:#7c8698;
+  --line:#2b3242;
+  --line-soft:#232a38;
+  --radius:12px;
+  --radius-sm:8px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+  --maxw:1320px;
+  --header-h:64px;
+  --notice-h:40px;
+  --sticky:calc(var(--header-h) + var(--notice-h));
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  background:
+    radial-gradient(1200px 500px at 80% -10%, rgba(232,182,76,.10), transparent 60%),
+    radial-gradient(900px 400px at 0% 0%, rgba(90,120,200,.10), transparent 55%),
+    var(--bg);
+  color:var(--text);
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  font-size:15px;
+  line-height:1.7;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+h1,h2,h3,h4{margin:0;line-height:1.35;font-weight:700}
+p{margin:0}
+ul,ol{margin:0;padding:0;list-style:none}
+button{font-family:inherit}
+.container{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 22px}
+section[id],div[id]{scroll-margin-top:calc(var(--sticky) + 14px)}
+
+/* ===== 吸顶公告条 ===== */
+.notice-bar{
+  position:sticky;top:0;z-index:60;
+  background:linear-gradient(90deg,#2a2010,#1c2230 55%,#2a2010);
+  border-bottom:1px solid rgba(232,182,76,.28);
+  height:var(--notice-h);
+  display:flex;align-items:center;
+  font-size:13px;color:var(--gold-soft);
+}
+.notice-bar .container{display:flex;align-items:center;gap:12px;overflow:hidden}
+.notice-tag{
+  flex:none;background:var(--gold);color:#1a1204;font-weight:700;
+  border-radius:4px;padding:1px 8px;font-size:12px;letter-spacing:.5px;
+}
+.notice-track{flex:1;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.notice-track b{color:#fff;font-weight:600}
+.notice-more{flex:none;color:var(--gold);font-size:12px;border-bottom:1px dashed rgba(232,182,76,.5)}
+
+/* ===== 吸顶页头 ===== */
+.site-header{
+  position:sticky;top:var(--notice-h);z-index:55;
+  height:var(--header-h);
+  background:rgba(13,15,20,.88);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line-soft);
+}
+.header-inner{display:flex;align-items:center;gap:22px;height:var(--header-h)}
+.brand{display:flex;align-items:center;gap:10px;flex:none}
+.brand-mark{width:36px;height:36px;flex:none}
+.brand-text{display:flex;flex-direction:column;line-height:1.15}
+.brand-name{font-size:17px;font-weight:800;letter-spacing:.5px;color:var(--gold-soft)}
+.brand-sub{font-size:10px;color:var(--text-mute);letter-spacing:2px}
+.main-nav{display:flex;gap:4px;flex:1;min-width:0;overflow:hidden}
+.main-nav a{
+  padding:6px 11px;border-radius:7px;font-size:13.5px;color:var(--text-dim);
+  white-space:nowrap;transition:.18s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--panel-2);color:var(--gold-soft);outline:none}
+.header-actions{display:flex;align-items:center;gap:10px;flex:none}
+.search-wrap{position:relative}
+.search-input{
+  width:190px;height:34px;border-radius:17px;border:1px solid var(--line);
+  background:var(--panel);color:var(--text);font-size:13px;padding:0 34px 0 14px;
+}
+.search-input::placeholder{color:var(--text-mute)}
+.search-input:focus{outline:none;border-color:var(--gold-deep);background:#1b2130}
+.search-icon{position:absolute;right:11px;top:50%;transform:translateY(-50%);width:15px;height:15px;color:var(--text-mute);pointer-events:none}
+.btn-ghost{
+  height:34px;padding:0 15px;border-radius:17px;border:1px solid rgba(232,182,76,.45);
+  background:transparent;color:var(--gold-soft);font-size:13px;cursor:pointer;white-space:nowrap;
+}
+.btn-ghost:hover{background:rgba(232,182,76,.12)}
+.menu-btn{display:none;width:36px;height:34px;border:1px solid var(--line);background:var(--panel);border-radius:8px;color:var(--text);cursor:pointer;align-items:center;justify-content:center}
+.mobile-nav{display:none;background:var(--bg-soft);border-bottom:1px solid var(--line);padding:10px 22px 16px}
+.mobile-nav.open{display:block}
+.mobile-nav a{display:block;padding:9px 10px;border-radius:7px;font-size:14px;color:var(--text-dim)}
+.mobile-nav a:hover{background:var(--panel-2);color:var(--gold-soft)}
+
+/* ===== 首屏 ===== */
+.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line-soft);padding:52px 0 46px}
+.hero::before{
+  content:"";position:absolute;inset:0;
+  background:
+    radial-gradient(700px 320px at 78% 30%, rgba(232,182,76,.14), transparent 65%),
+    linear-gradient(180deg,rgba(20,24,33,.5),rgba(13,15,20,0));
+  pointer-events:none;
+}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:center}
+.hero-eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;color:var(--gold);letter-spacing:1px;margin-bottom:16px}
+.hero-eyebrow::before{content:"";width:26px;height:1px;background:var(--gold)}
+.hero h1{font-size:clamp(30px,4vw,46px);font-weight:900;letter-spacing:1px;color:#fff}
+.hero h1 span{background:linear-gradient(180deg,#f7dd9a,#d9a331);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-desc{margin-top:18px;max-width:560px;color:var(--text-dim);font-size:15px}
+.hero-desc b{color:var(--gold-soft);font-weight:600}
+.hero-stats{display:flex;flex-wrap:wrap;gap:26px;margin-top:26px}
+.hero-stat{min-width:96px}
+.hero-stat strong{display:block;font-size:22px;color:var(--gold-soft);font-weight:800;letter-spacing:.5px}
+.hero-stat span{font-size:12.5px;color:var(--text-mute)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn-primary{
+  display:inline-flex;align-items:center;gap:8px;height:44px;padding:0 24px;border-radius:22px;
+  background:linear-gradient(135deg,#f2cb70,#c9952b);color:#1c1403;font-weight:700;font-size:14.5px;
+  box-shadow:0 8px 22px rgba(200,150,50,.28);border:none;cursor:pointer;transition:.2s;
+}
+.btn-primary:hover{transform:translateY(-1px);box-shadow:0 12px 26px rgba(200,150,50,.36)}
+.btn-outline{
+  display:inline-flex;align-items:center;gap:8px;height:44px;padding:0 22px;border-radius:22px;
+  border:1px solid var(--line);color:var(--text-dim);font-size:14.5px;background:transparent;transition:.2s;
+}
+.btn-outline:hover{border-color:var(--gold-deep);color:var(--gold-soft)}
+
+/* 首屏视觉：仓库货架 */
+.hero-visual{position:relative;height:340px}
+.shelf{
+  position:absolute;border:1px solid rgba(232,182,76,.32);border-radius:10px;
+  background:linear-gradient(180deg,rgba(33,39,54,.9),rgba(20,24,33,.9));
+  box-shadow:var(--shadow);padding:12px;
+}
+.shelf-1{top:0;left:0;width:62%;height:150px;transform:rotate(-2deg)}
+.shelf-2{top:64px;right:0;width:56%;height:150px;transform:rotate(2.5deg)}
+.shelf-3{bottom:0;left:14%;width:56%;height:120px;transform:rotate(-1deg)}
+.shelf-label{font-size:11px;color:var(--gold);letter-spacing:1.5px;margin-bottom:8px;display:flex;justify-content:space-between;align-items:center}
+.shelf-label i{font-style:normal;color:var(--text-mute);letter-spacing:0}
+.shelf-bars{display:flex;gap:5px;align-items:flex-end;height:82px}
+.shelf-bars span{flex:1;border-radius:3px 3px 0 0;background:linear-gradient(180deg,rgba(232,182,76,.75),rgba(169,124,31,.35))}
+.hero-badge{
+  position:absolute;right:6%;top:-6px;z-index:3;
+  background:var(--gold);color:#1c1403;font-size:11.5px;font-weight:800;
+  padding:5px 11px;border-radius:14px;box-shadow:0 6px 16px rgba(0,0,0,.4);letter-spacing:.5px;
+}
+
+/* ===== 主体三栏 ===== */
+.layout{
+  display:grid;
+  grid-template-columns:180px minmax(0,1fr) 250px;
+  gap:30px;
+  padding:36px 0 60px;
+  align-items:start;
+}
+.col-left{position:sticky;top:calc(var(--sticky) + 16px)}
+.col-right{position:sticky;top:calc(var(--sticky) + 16px)}
+.panel{
+  background:var(--panel);border:1px solid var(--line-soft);border-radius:var(--radius);
+}
+.panel-head{
+  padding:12px 14px;border-bottom:1px solid var(--line-soft);
+  display:flex;justify-content:space-between;align-items:center;
+  font-size:12.5px;color:var(--gold);letter-spacing:1px;font-weight:700;
+}
+.panel-head em{font-style:normal;color:var(--text-mute);font-weight:400;letter-spacing:0;font-size:11px}
+
+/* 左频道索引 */
+.channel-list{padding:8px}
+.channel-list a{
+  display:flex;justify-content:space-between;align-items:center;gap:6px;
+  padding:8px 10px;border-radius:7px;font-size:13.5px;color:var(--text-dim);transition:.16s;
+}
+.channel-list a:hover,.channel-list a:focus-visible{background:var(--panel-2);color:var(--gold-soft);outline:none}
+.channel-list a b{font-weight:400;font-size:11px;color:var(--text-mute)}
+.channel-note{padding:12px 14px;font-size:12px;color:var(--text-mute);border-top:1px solid var(--line-soft);line-height:1.6}
+
+/* 主栏 */
+.section{margin-bottom:38px}
+.section:last-child{margin-bottom:0}
+.section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:14px;margin-bottom:16px;flex-wrap:wrap}
+.section-title{font-size:20px;letter-spacing:.5px}
+.section-title small{display:block;font-size:12px;color:var(--text-mute);font-weight:400;letter-spacing:1px;margin-top:4px}
+.section-more{font-size:12.5px;color:var(--gold);border-bottom:1px dashed rgba(232,182,76,.4);padding-bottom:1px}
+
+/* 概览 */
+.overview{
+  background:linear-gradient(160deg,rgba(33,39,54,.9),rgba(20,24,33,.85));
+  border:1px solid var(--line-soft);border-radius:var(--radius);padding:22px 24px;
+}
+.overview p{color:var(--text-dim);font-size:14.5px;margin-bottom:12px}
+.overview p:last-child{margin-bottom:0}
+.overview strong{color:var(--gold-soft);font-weight:600}
+.overview .tag-row{margin-top:14px}
+
+/* 卡片网格 */
+.card-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.card{
+  background:var(--panel);border:1px solid var(--line-soft);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:.2s;
+}
+.card:hover{border-color:rgba(232,182,76,.4);transform:translateY(-2px);box-shadow:var(--shadow)}
+.card-cover{position:relative;aspect-ratio:4/3;overflow:hidden;background:#11141b}
+.card-cover img{width:100%;height:100%;object-fit:cover}
+.card-badge{
+  position:absolute;left:9px;top:9px;background:rgba(13,15,20,.82);border:1px solid rgba(232,182,76,.35);
+  color:var(--gold-soft);font-size:11px;padding:2px 8px;border-radius:10px;backdrop-filter:blur(4px);
+}
+.card-hot{position:absolute;right:9px;bottom:9px;background:rgba(13,15,20,.82);color:#ffd77a;font-size:11px;padding:2px 8px;border-radius:10px}
+.card-body{padding:13px 14px 15px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card-title{font-size:15px;font-weight:700;color:#fff}
+.card-title:hover{color:var(--gold-soft)}
+.card-desc{font-size:12.8px;color:var(--text-dim);line-height:1.65}
+.tag-row{display:flex;flex-wrap:wrap;gap:6px}
+.tag{
+  font-size:11.5px;color:var(--text-dim);background:var(--panel-2);
+  border:1px solid var(--line);border-radius:20px;padding:2px 9px;
+}
+.tag.gold{color:var(--gold-soft);border-color:rgba(232,182,76,.35);background:rgba(232,182,76,.08)}
+.card-meta{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:6px;border-top:1px dashed var(--line-soft);font-size:11.5px;color:var(--text-mute)}
+.card-meta .score{color:var(--gold);font-weight:700;font-size:13px}
+
+/* 更新列表 */
+.update-list{display:flex;flex-direction:column;gap:0;background:var(--panel);border:1px solid var(--line-soft);border-radius:var(--radius);overflow:hidden}
+.update-item{display:grid;grid-template-columns:82px minmax(0,1fr) auto;gap:14px;align-items:center;padding:12px 16px;border-bottom:1px solid var(--line-soft)}
+.update-item:last-child{border-bottom:none}
+.update-item:hover{background:var(--panel-2)}
+.update-time{font-size:12px;color:var(--text-mute);font-variant-numeric:tabular-nums}
+.update-main b{font-size:14px;color:#fff;font-weight:600;margin-right:8px}
+.update-main span{font-size:12.8px;color:var(--text-dim)}
+.update-type{font-size:11px;color:var(--gold);border:1px solid rgba(232,182,76,.3);border-radius:10px;padding:1px 8px;white-space:nowrap}
+
+/* 分类入口 */
+.cat-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.cat-item{
+  background:var(--panel);border:1px solid var(--line-soft);border-radius:var(--radius-sm);
+  padding:14px 14px;transition:.18s;cursor:pointer;text-align:left;
+}
+.cat-item:hover,.cat-item:focus-visible{border-color:var(--gold-deep);background:var(--panel-2);outline:none}
+.cat-item strong{display:block;font-size:14px;color:#fff;margin-bottom:4px}
+.cat-item span{font-size:12px;color:var(--text-mute)}
+.cat-item.active{border-color:var(--gold);background:rgba(232,182,76,.10)}
+.cat-item.active strong{color:var(--gold-soft)}
+.filter-hint{font-size:12.5px;color:var(--text-mute);margin-bottom:12px}
+.filter-hint b{color:var(--gold-soft);font-weight:600}
+.no-result{padding:22px;text-align:center;color:var(--text-mute);font-size:13.5px;border:1px dashed var(--line);border-radius:var(--radius);display:none}
+
+/* 深度解析 */
+.article{
+  background:var(--panel);border:1px solid var(--line-soft);border-radius:var(--radius);
+  padding:26px 28px;
+}
+.article h3{font-size:16.5px;color:var(--gold-soft);margin:22px 0 10px;padding-left:12px;border-left:3px solid var(--gold-deep)}
+.article h3:first-of-type{margin-top:0}
+.article p{color:var(--text-dim);font-size:14px;margin-bottom:10px}
+.article strong{color:#fff;font-weight:600}
+.article ul{margin:8px 0 12px;display:flex;flex-direction:column;gap:7px}
+.article li{color:var(--text-dim);font-size:13.8px;padding-left:18px;position:relative}
+.article li::before{content:"";position:absolute;left:2px;top:9px;width:6px;height:6px;border-radius:2px;background:var(--gold-deep)}
+.article li b{color:var(--gold-soft);font-weight:600}
+
+/* 指南步骤 */
+.steps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.step{
+  background:var(--panel);border:1px solid var(--line-soft);border-radius:var(--radius);
+  padding:16px 18px;display:flex;gap:14px;
+}
+.step-no{
+  flex:none;width:34px;height:34px;border-radius:9px;display:flex;align-items:center;justify-content:center;
+  background:rgba(232,182,76,.12);border:1px solid rgba(232,182,76,.35);color:var(--gold-soft);
+  font-weight:800;font-size:14px;
+}
+.step h4{font-size:14px;color:#fff;margin-bottom:5px}
+.step p{font-size:12.8px;color:var(--text-dim)}
+
+/* FAQ */
+.faq{display:flex;flex-direction:column;gap:10px}
+.faq details{
+  background:var(--panel);border:1px solid var(--line-soft);border-radius:var(--radius-sm);overflow:hidden;
+}
+.faq summary{
+  padding:13px 16px;font-size:14px;font-weight:600;color:#fff;cursor:pointer;list-style:none;
+  display:flex;justify-content:space-between;align-items:center;gap:12px;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--gold);font-size:18px;font-weight:400;transition:.2s}
+.faq details[open] summary::after{content:"−"}
+.faq summary:focus-visible{outline:2px solid var(--gold-deep);outline-offset:-2px}
+.faq .faq-body{padding:0 16px 14px;font-size:13.5px;color:var(--text-dim)}
+
+/* 评论 */
+.comments{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.comment{background:var(--panel);border:1px solid var(--line-soft);border-radius:var(--radius-sm);padding:13px 15px}
+.comment-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:7px}
+.comment-user{font-size:13px;font-weight:600;color:var(--gold-soft)}
+.comment-user .avatar{
+  display:inline-flex;width:22px;height:22px;border-radius:50%;margin-right:7px;align-items:center;justify-content:center;
+  background:var(--panel-2);border:1px solid var(--line);font-size:11px;color:var(--text-dim);vertical-align:-6px;
+}
+.comment-time{font-size:11px;color:var(--text-mute)}
+.comment p{font-size:12.9px;color:var(--text-dim)}
+.comment p b{color:#fff;font-weight:600}
+
+/* 资讯 */
+.news-list{display:flex;flex-direction:column;gap:12px}
+.news-item{
+  display:grid;grid-template-columns:120px minmax(0,1fr);gap:14px;
+  background:var(--panel);border:1px solid var(--line-soft);border-radius:var(--radius);overflow:hidden;
+}
+.news-item img{width:120px;height:100%;min-height:86px;object-fit:cover}
+.news-body{padding:11px 14px 12px 0}
+.news-body h4{font-size:14px;color:#fff;margin-bottom:4px}
+.news-body h4:hover{color:var(--gold-soft)}
+.news-body .news-date{font-size:11.5px;color:var(--text-mute);margin-bottom:3px}
+.news-body p{font-size:12.6px;color:var(--text-dim)}
+
+/* 相关推荐标签索引 */
+.rel-grid{display:flex;flex-wrap:wrap;gap:9px}
+.rel-tag{
+  font-size:12.8px;color:var(--text-dim);background:var(--panel);border:1px solid var(--line);
+  border-radius:20px;padding:6px 14px;transition:.16s;
+}
+.rel-tag:hover{border-color:var(--gold-deep);color:var(--gold-soft);background:var(--panel-2)}
+.rel-tag b{color:var(--gold);font-weight:600;font-size:11px;margin-left:5px}
+
+/* 榜单 */
+.rank-list{display:flex;flex-direction:column;background:var(--panel);border:1px solid var(--line-soft);border-radius:var(--radius);overflow:hidden}
+.rank-item{display:flex;align-items:center;gap:13px;padding:11px 15px;border-bottom:1px solid var(--line-soft)}
+.rank-item:last-child{border-bottom:none}
+.rank-no{flex:none;width:22px;text-align:center;font-weight:800;font-size:14px;color:var(--text-mute)}
+.rank-item:nth-child(1) .rank-no{color:#ffcf5c}
+.rank-item:nth-child(2) .rank-no{color:#cfd6e4}
+.rank-item:nth-child(3) .rank-no{color:#d9a26a}
+.rank-main{flex:1;min-width:0}
+.rank-main b{display:block;font-size:13.5px;color:#fff;font-weight:600}
+.rank-main span{font-size:11.5px;color:var(--text-mute)}
+.rank-score{font-size:13px;color:var(--gold);font-weight:700}
+
+/* 右栏 */
+.right-section{margin-bottom:18px}
+.right-list{padding:8px}
+.right-list a{display:block;padding:7px 9px;border-radius:6px;font-size:13px;color:var(--text-dim)}
+.right-list a:hover{background:var(--panel-2);color:var(--gold-soft)}
+.right-list a span{color:var(--text-mute);font-size:11.5px;margin-left:6px}
+.timeline{padding:12px 14px;display:flex;flex-direction:column;gap:13px}
+.tl-item{position:relative;padding-left:18px}
+.tl-item::before{content:"";position:absolute;left:0;top:6px;width:7px;height:7px;border-radius:50%;background:var(--gold-deep);box-shadow:0 0 0 3px rgba(232,182,76,.12)}
+.tl-item time{display:block;font-size:11px;color:var(--gold);letter-spacing:.5px;margin-bottom:2px}
+.tl-item b{font-size:13px;color:#fff;font-weight:600;display:block}
+.tl-item span{font-size:12px;color:var(--text-mute)}
+.trust{display:flex;gap:12px;padding:12px 14px;flex-wrap:wrap}
+.trust-item{flex:1;min-width:70px;text-align:center;background:var(--panel-2);border-radius:8px;padding:9px 6px}
+.trust-item strong{display:block;font-size:15px;color:var(--gold-soft);font-weight:800}
+.trust-item span{font-size:11px;color:var(--text-mute)}
+
+/* 页尾 */
+.site-footer{border-top:1px solid var(--line-soft);background:var(--bg-soft);padding:40px 0 26px;margin-top:10px}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:30px}
+.footer-brand{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.footer-brand .brand-name{font-size:16px}
+.footer-desc{font-size:13px;color:var(--text-mute);max-width:320px;line-height:1.75}
+.footer-col h5{font-size:12.5px;color:var(--gold);letter-spacing:1px;margin-bottom:11px;font-weight:700}
+.footer-col a{display:block;font-size:12.8px;color:var(--text-dim);padding:3px 0}
+.footer-col a:hover{color:var(--gold-soft)}
+.footer-bottom{margin-top:30px;padding-top:18px;border-top:1px solid var(--line-soft);display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:12px;color:var(--text-mute)}
+.footer-bottom .legal a{color:var(--text-mute);margin-left:16px}
+.footer-bottom .legal a:hover{color:var(--gold-soft)}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:20px;bottom:24px;z-index:50;width:40px;height:40px;border-radius:50%;
+  background:var(--panel-2);border:1px solid var(--line);color:var(--gold-soft);cursor:pointer;
+  display:flex;align-items:center;justify-content:center;font-size:16px;opacity:0;pointer-events:none;transition:.25s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--gold);color:#1c1403;border-color:var(--gold)}
+
+/* 响应式 */
+@media (max-width:1080px){
+  .layout{grid-template-columns:170px minmax(0,1fr);gap:24px}
+  .col-right{position:static;grid-column:1 / -1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:start}
+  .col-right .right-section{margin-bottom:0}
+  .card-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .cat-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:860px){
+  .main-nav{display:none}
+  .menu-btn{display:flex}
+  .search-input{width:150px}
+  .hero-grid{grid-template-columns:1fr;gap:30px}
+  .hero-visual{height:280px;max-width:460px}
+}
+@media (max-width:740px){
+  .container{padding:0 16px}
+  .layout{grid-template-columns:1fr;gap:22px;padding-top:24px}
+  .col-left{position:static}
+  .col-left .panel{display:none}
+  .col-right{grid-template-columns:1fr}
+  .card-grid{grid-template-columns:1fr}
+  .cat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .steps{grid-template-columns:1fr}
+  .comments{grid-template-columns:1fr}
+  .news-item{grid-template-columns:96px minmax(0,1fr)}
+  .news-item img{width:96px}
+  .update-item{grid-template-columns:minmax(0,1fr) auto;gap:8px 12px}
+  .update-time{grid-column:1 / -1;font-size:11px}
+  .footer-grid{grid-template-columns:1fr 1fr;gap:22px}
+  .article{padding:20px 18px}
+  .hero{padding:36px 0 34px}
+  .search-input{width:110px}
+  .header-actions .btn-ghost{display:none}
+  .to-top{right:14px;bottom:16px}
+  .brand-sub{display:none}
+}
+@media (max-width:400px){
+  .search-wrap{display:none}
+  .cat-grid{grid-template-columns:1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- 吸顶公告条 -->
+<div class="notice-bar">
+  <div class="container">
+    <span class="notice-tag">更新</span>
+    <div class="notice-track">本周新增 <b>18 部</b> 片源与 <b>6 部</b> 4K 修复版；「冬夜谍战单元」与「犯罪纪实片单」已上线，可按类型筛选查看。</div>
+    <a class="notice-more" href="#updates">查看更新</a>
+  </div>
+</div>
+
+<!-- 吸顶页头 -->
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="#top" aria-label="黄金仓库永久免费首页">
+      <svg class="brand-mark" viewBox="0 0 40 40" role="img" aria-label="黄金仓库标志">
+        <defs>
+          <linearGradient id="gm" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#f7dd9a"/>
+            <stop offset="1" stop-color="#c9952b"/>
+          </linearGradient>
+        </defs>
+        <rect x="2" y="2" width="36" height="36" rx="9" fill="#161a24" stroke="url(#gm)" stroke-width="1.6"/>
+        <path d="M11 27V15l9-5 9 5v12" fill="none" stroke="url(#gm)" stroke-width="1.8" stroke-linejoin="round"/>
+        <path d="M15 27v-7h10v7" fill="none" stroke="url(#gm)" stroke-width="1.6"/>
+        <circle cx="20" cy="16.5" r="2.1" fill="url(#gm)"/>
+      </svg>
+      <span class="brand-text">
+        <span class="brand-name">黄金仓库永久免费</span>
+        <span class="brand-sub">GOLD VAULT ARCHIVE</span>
+      </span>
+    </a>
+    <nav class="main-nav" aria-label="主导航">
+      <a href="#overview">仓库概览</a>
+      <a href="#featured">精选片源</a>
+      <a href="#updates">最新更新</a>
+      <a href="#categories">分类检索</a>
+      <a href="#analysis">深度解析</a>
+      <a href="#guide">观看指南</a>
+      <a href="#faq">常见问答</a>
+      <a href="#comments">观众评论</a>
+    </nav>
+    <div class="header-actions">
+      <div class="search-wrap">
+        <input class="search-input" id="searchInput" type="search" placeholder="搜索片名 / 类型" aria-label="搜索片名或类型">
+        <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/>
+        </svg>
+      </div>
+      <a class="btn-ghost" href="#featured">片单入口</a>
+      <button class="menu-btn" id="menuBtn" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mobileNav">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+  <nav class="mobile-nav" id="mobileNav" aria-label="移动端导航">
+    <a href="#overview">仓库概览</a>
+    <a href="#featured">精选片源</a>
+    <a href="#updates">最新更新</a>
+    <a href="#categories">分类检索</a>
+    <a href="#analysis">深度解析</a>
+    <a href="#guide">观看指南</a>
+    <a href="#faq">常见问答</a>
+    <a href="#comments">观众评论</a>
+    <a href="#news">相关资讯</a>
+    <a href="#related">相关推荐</a>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="hero-eyebrow">可长期观看的影像片库</div>
+        <h1><span>黄金仓库永久免费</span></h1>
+        <p class="hero-desc">一个按类型归档的影像片库：犯罪片、谍战剧、纪实纪录、经典修复、动画短片五个主区，合计 <b>2,400+</b> 部条目，支持按年代、地区、评分与时长筛选。所有片源标注清晰度与字幕状态，看完即可留下判断，不必为查找花时间。</p>
+        <div class="hero-stats">
+          <div class="hero-stat"><strong>2,400+</strong><span>在库条目</span></div>
+          <div class="hero-stat"><strong>18 部</strong><span>本周新增</span></div>
+          <div class="hero-stat"><strong>4K 修复</strong><span>累计 216 部</span></div>
+          <div class="hero-stat"><strong>5 大区</strong><span>类型分区</span></div>
+        </div>
+        <div class="hero-actions">
+          <a class="btn-primary" href="#featured">进入精选片源
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg>
+          </a>
+          <a class="btn-outline" href="#categories">按类型筛选</a>
+        </div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <span class="hero-badge">永久免费 · 无需登录</span>
+        <div class="shelf shelf-1">
+          <div class="shelf-label">犯罪档案区 <i>486 部</i></div>
+          <div class="shelf-bars">
+            <span style="height:52%"></span><span style="height:78%"></span><span style="height:40%"></span>
+            <span style="height:92%"></span><span style="height:64%"></span><span style="height:82%"></span>
+            <span style="height:48%"></span><span style="height:70%"></span>
+          </div>
+        </div>
+        <div class="shelf shelf-2">
+          <div class="shelf-label">谍战单元 <i>312 部</i></div>
+          <div class="shelf-bars">
+            <span style="height:66%"></span><span style="height:44%"></span><span style="height:88%"></span>
+            <span style="height:58%"></span><span style="height:76%"></span><span style="height:36%"></span>
+          </div>
+        </div>
+        <div class="shelf shelf-3">
+          <div class="shelf-label">修复经典 <i>216 部</i></div>
+          <div class="shelf-bars">
+            <span style="height:60%"></span><span style="height:84%"></span><span style="height:46%"></span>
+            <span style="height:72%"></span><span style="height:94%"></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="container layout">
+
+    <!-- 左频道索引 -->
+    <aside class="col-left" aria-label="频道索引">
+      <div class="panel">
+        <div class="panel-head">频道索引 <em>5 区</em></div>
+        <nav class="channel-list" aria-label="频道列表">
+          <a href="#categories">犯罪档案 <b>486</b></a>
+          <a href="#categories">谍战单元 <b>312</b></a>
+          <a href="#categories">纪实纪录 <b>398</b></a>
+          <a href="#categories">经典修复 <b>216</b></a>
+          <a href="#categories">动画短片 <b>174</b></a>
+          <a href="#categories">创作者访谈 <b>96</b></a>
+          <a href="#categories">黑帮年代剧 <b>142</b></a>
+          <a href="#categories">法庭与律政 <b>128</b></a>
+        </nav>
+        <div class="channel-note">片源按清晰度标注：4K 修复 / 1080P / 720P，字幕状态单独标注，未完成字幕的条目会显示进度。</div>
+      </div>
+    </aside>
+
+    <!-- 主内容 -->
+    <div class="col-main">
+
+      <!-- 1. 主题领域概览 -->
+      <section class="section" id="overview">
+        <div class="section-head">
+          <h2 class="section-title">仓库概览<small>这个片库里到底收着哪些内容</small></h2>
+        </div>
+        <div class="overview">
+          <p><strong>黄金仓库永久免费</strong>指向的是一类以类型归档为核心的影像资源集合，它把过去散落在不同渠道的作品按题材、年代与制作方式重新组织。当前库内最完整的五个方向是犯罪片、谍战剧、纪实纪录、经典修复与动画短片，其中犯罪片与谍战剧合计占比接近四成，也是观众检索最密集的区域。</p>
+          <p>犯罪片方向侧重案件结构清晰的影片与剧集，如《寒夜档案》《第七号证人》这类以调查推进叙事的作品；谍战剧方向则偏向多线并行的长剧，如《雾港密电》《双面棋局》，单集信息密度较高，适合连续观看。纪实纪录以真实案件复盘、行业观察和城市档案为主，经典修复则集中在 1950—1990 年代的胶片作品，多数已完成 4K 扫描。</p>
+          <p>近几年新增内容里，<strong>动画短片</strong>与<strong>创作者访谈</strong>增长明显。动画短片多为 8—20 分钟的实验性作品，访谈则记录导演与摄影的创作方法，适合在看完正片后补足背景。对于第一次接触这个片库的观众，建议先从犯罪片的高分条目入手，再按年代向后延伸，能较快建立对整体选片标准的判断。</p>
+          <div class="tag-row">
+            <span class="tag gold">犯罪片</span>
+            <span class="tag gold">谍战剧</span>
+            <span class="tag">纪实纪录</span>
+            <span class="tag">经典修复</span>
+            <span class="tag">动画短片</span>
+            <span class="tag">创作者访谈</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. 精选内容推荐 -->
+      <section class="section" id="featured">
+        <div class="section-head">
+          <h2 class="section-title">精选片源<small>当下值得投入时间的 9 部条目</small></h2>
+          <a class="section-more" href="#categories">按分类筛选</a>
+        </div>
+        <div class="card-grid" id="featuredGrid">
+
+          <article class="card" data-cat="犯罪档案" data-keyword="寒夜档案 犯罪 调查 悬疑">
+            <div class="card-cover">
+              <img src="https://picsum.photos/seed/hanye-dangan21/400/300" width="400" height="300" loading="lazy" alt="寒夜档案犯罪剧封面">
+              <span class="card-badge">犯罪档案</span>
+              <span class="card-hot">热度 96</span>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">寒夜档案</h3>
+              <p class="card-desc">以北方工业城连环失踪案为线索，用双时间线还原十年调查过程。第 6 集起转入庭审视角，节奏明显收紧。</p>
+              <div class="tag-row"><span class="tag">双线叙事</span><span class="tag">庭审</span><span class="tag">城市档案</span></div>
+              <div class="card-meta"><span>12 集全 · 1080P</span><span class="score">9.1</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-cat="谍战单元" data-keyword="雾港密电 谍战 多线 长剧">
+            <div class="card-cover">
+              <img src="https://picsum.photos/seed/wugang-midian34/400/300" width="400" height="300" loading="lazy" alt="雾港密电谍战剧封面">
+              <span class="card-badge">谍战单元</span>
+              <span class="card-hot">热度 93</span>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">雾港密电</h3>
+              <p class="card-desc">1940 年代港口城市的三方情报角力，密电破译线与人物关系线交叉推进，适合喜欢慢热铺设的观众。</p>
+              <div class="tag-row"><span class="tag">情报战</span><span class="tag">年代剧</span><span class="tag">群像</span></div>
+              <div class="card-meta"><span>32 集全 · 4K 修复</span><span class="score">8.8</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-cat="纪实纪录" data-keyword="夜班巡警 纪实 纪录片 城市">
+            <div class="card-cover">
+              <img src="https://picsum.photos/seed/yeban-xunjing12/400/300" width="400" height="300" loading="lazy" alt="夜班巡警纪录片封面">
+              <span class="card-badge">纪实纪录</span>
+              <span class="card-hot">热度 88</span>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">夜班巡警</h3>
+              <p class="card-desc">跟拍一支夜间巡逻队的 90 天，镜头克制，几乎没有旁白。第 3 集关于走失老人的处理段落是讨论焦点。</p>
+              <div class="tag-row"><span class="tag">跟拍</span><span class="tag">城市观察</span><span class="tag">无旁白</span></div>
+              <div class="card-meta"><span>6 集全 · 1080P</span><span class="score">8.9</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-cat="经典修复" data-keyword="旧城十二时 经典 修复 黑白">
+            <div class="card-cover">
+              <img src="https://picsum.photos/seed/jiucheng-shiershi08/400/300" width="400" height="300" loading="lazy" alt="旧城十二时修复版封面">
+              <span class="card-badge">经典修复</span>
+              <span class="card-hot">热度 84</span>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">旧城十二时</h3>
+              <p class="card-desc">1962 年黑白片，4K 扫描后保留颗粒感。以一天十二个时辰串起旧城街巷众生，修复版补回了两段删减镜头。</p>
+              <div class="tag-row"><span class="tag">黑白</span><span class="tag">城市群像</span><span class="tag">删减补回</span></div>
+              <div class="card-meta"><span>片长 112 分钟 · 4K</span><span class="score">9.3</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-cat="动画短片" data-keyword="纸灯 动画 短片 实验">
+            <div class="card-cover">
+              <img src="https://picsum.photos/seed/zhideng-anime19/400/300" width="400" height="300" loading="lazy" alt="纸灯动画短片封面">
+              <span class="card-badge">动画短片</span>
+              <span class="card-hot">热度 81</span>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">纸灯</h3>
+              <p class="card-desc">14 分钟手绘短片，讲一个修灯人与一盏不灭的纸灯。色彩克制，结尾长镜头在社区被反复截帧讨论。</p>
+              <div class="tag-row"><span class="tag">手绘</span><span class="tag">实验叙事</span><span class="tag">14 分钟</span></div>
+              <div class="card-meta"><span>短片 · 720P</span><span class="score">8.6</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-cat="黑帮年代剧" data-keyword="南码头的规矩 黑帮 年代剧">
+            <div class="card-cover">
+              <img src="https://picsum.photos/seed/nanmatou-guiju27/400/300" width="400" height="300" loading="lazy" alt="南码头的规矩黑帮年代剧封面">
+              <span class="card-badge">黑帮年代剧</span>
+              <span class="card-hot">热度 86</span>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">南码头的规矩</h3>
+              <p class="card-desc">以码头帮派更替为轴，重点不在打斗而在规矩如何形成。第 9 集的分家谈判几乎是整剧的转折点。</p>
+              <div class="tag-row"><span class="tag">帮派</span><span class="tag">年代</span><span class="tag">群像</span></div>
+              <div class="card-meta"><span>24 集全 · 1080P</span><span class="score">8.5</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-cat="法庭与律政" data-keyword="第七号证人 法庭 律政 剧">
+            <div class="card-cover">
+              <img src="https://picsum.photos/seed/diqihao-zhengren41/400/300" width="400" height="300" loading="lazy" alt="第七号证人法庭剧封面">
+              <span class="card-badge">法庭与律政</span>
+              <span class="card-hot">热度 89</span>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">第七号证人</h3>
+              <p class="card-desc">全剧围绕一份证词的可信度展开，庭审戏占比过半。适合对证据规则和交叉询问感兴趣的观众。</p>
+              <div class="tag-row"><span class="tag">庭审</span><span class="tag">证据链</span><span class="tag">单元剧</span></div>
+              <div class="card-meta"><span>16 集全 · 1080P</span><span class="score">8.7</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-cat="创作者访谈" data-keyword="镜头背后 访谈 创作者 摄影">
+            <div class="card-cover">
+              <img src="https://picsum.photos/seed/jingtou-beihou55/400/300" width="400" height="300" loading="lazy" alt="镜头背后创作者访谈封面">
+              <span class="card-badge">创作者访谈</span>
+              <span class="card-hot">热度 76</span>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">镜头背后：夜戏怎么拍</h3>
+              <p class="card-desc">摄影指导谈夜间外景的布光取舍，附三段现场调光对比。看完再回看正片，会更容易注意到光源位置。</p>
+              <div class="tag-row"><span class="tag">摄影</span><span class="tag">布光</span><span class="tag">幕后</span></div>
+              <div class="card-meta"><span>访谈 · 42 分钟</span><span class="score">8.4</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-cat="谍战单元" data-keyword="双面棋局 谍战 反转 长剧">
+            <div class="card-cover">
+              <img src="https://picsum.photos/seed/shuangmian-qiju63/400/300" width="400" height="300" loading="lazy" alt="双面棋局谍战剧封面">
+              <span class="card-badge">谍战单元</span>
+              <span class="card-hot">热度 91</span>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">双面棋局</h3>
+              <p class="card-desc">双主角身份互为镜像，前 8 集铺设较多，第 9 集后每集都有立场翻转。建议连续观看以免遗漏伏笔。</p>
+              <div class="tag-row"><span class="tag">双主角</span><span class="tag">反转</span><span class="tag">长剧</span></div>
+              <div class="card-meta"><span>28 集全 · 4K 修复</span><span class="score">9.0</span></div>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- 3. 最新更新 -->
+      <section class="section" id="updates">
+        <div class="section-head">
+          <h2 class="section-title">最新更新<small>近 7 天入库与状态变化</small></h2>
+        </div>
+        <div class="update-list">
+          <div class="update-item"><span class="update-time">11-29 09:20</span><div class="update-main"><b>寒夜档案</b><span>第 12 集上线，全剧完结，字幕已同步完成</span></div><span class="update-type">完结</span></div>
+          <div class="update-item"><span class="update-time">11-29 08:05</span><div class="update-main"><b>雾港密电</b><span>4K 修复版替换原 1080P 源，画幅比例恢复为 1.85:1</span></div><span class="update-type">修复</span></div>
+          <div class="update-item"><span class="update-time">11-28 21:40</span><div class="update-main"><b>夜班巡警</b><span>新增第 3 集导演解说音轨，含现场收音说明</span></div><span class="update-type">音轨</span></div>
+          <div class="update-item"><span class="update-time">11-28 18:12</span><div class="update-main"><b>旧城十二时</b><span>补回两段删减镜头，片长由 106 分钟调整为 112 分钟</span></div><span class="update-type">补档</span></div>
+          <div class="update-item"><span class="update-time">11-28 14:30</span><div class="update-main"><b>第七号证人</b><span>第 1—8 集字幕校对完成，修正 23 处法学术语译名</span></div><span class="update-type">校对</span></div>
+          <div class="update-item"><span class="update-time">11-27 20:00</span><div class="update-main"><b>纸灯</b><span>新增创作者手绘分镜稿 12 张，附在条目页末尾</span></div><span class="update-type">花絮</span></div>
+          <div class="update-item"><span class="update-time">11-27 16:45</span><div class="update-main"><b>南码头的规矩</b><span>第 9 集分家谈判片段新增中文字幕注释版</span></div><span class="update-type">注释</span></div>
+          <div class="update-item"><span class="update-time">11-27 10:10</span><div class="update-main"><b>双面棋局</b><span>第 9—16 集伏笔梳理长文上线，标注 41 处呼应点</span></div><span class="update-type">解析</span></div>
+          <div class="update-item"><span class="update-time">11-26 19:25</span><div class="update-main"><b>镜头背后</b><span>新增摄影器材与灯光清单，可对照正片夜戏查看</span></div><span class="update-type">资料</span></div>
+          <div class="update-item"><span class="update-time">11-26 11:00</span><div class="update-main"><b>冬夜谍战单元</b><span>专题上线，收录 18 部冬季背景谍战剧，支持按年代筛选</span></div><span class="update-type">专题</span></div>
+          <div class="update-item"><span class="update-time">11-25 15:40</span><div class="update-main"><b>犯罪纪实片单</b><span>新增 9 部真实案件纪录片，均标注信息来源与年份</span></div><span class="update-type">片单</span></div>
+          <div class="update-item"><span class="update-time">11-25 09:15</span><div class="update-main"><b>经典修复区</b><span>本月第 6 批修复完成，共 4 部 1950—1970 年代作品</span></div><span class="update-type">批次</span></div>
+        </div>
+      </section>
+
+      <!-- 4. 分类入口（筛选） -->
+      <section class="section" id="categories">
+        <div class="section-head">
+          <h2 class="section-title">分类检索<small>点击分类可筛选上方精选片源</small></h2>
+        </div>
+        <p class="filter-hint" id="filterHint">当前显示全部 <b>9</b> 部精选条目，可按类型点击筛选。</p>
+        <div class="cat-grid" role="group" aria-label="片源分类筛选">
+          <button class="cat-item active" data-filter="all" type="button"><strong>全部片源</strong><span>9 部精选</span></button>
+          <button class="cat-item" data-filter="犯罪档案" type="button"><strong>犯罪档案</strong><span>案件调查与庭审</span></button>
+          <button class="cat-item" data-filter="谍战单元" type="button"><strong>谍战单元</strong><span>情报角力长剧</span></button>
+          <button class="cat-item" data-filter="纪实纪录" type="button"><strong>纪实纪录</strong><span>真实跟拍与复盘</span></button>
+          <button class="cat-item" data-filter="经典修复" type="button"><strong>经典修复</strong><span>胶片 4K 扫描</span></button>
+          <button class="cat-item" data-filter="动画短片" type="button"><strong>动画短片</strong><span>实验性手绘</span></button>
+          <button class="cat-item" data-filter="黑帮年代剧" type="button"><strong>黑帮年代剧</strong><span>帮派与规矩</span></button>
+          <button class="cat-item" data-filter="法庭与律政" type="button"><strong>法庭与律政</strong><span>证据与交叉询问</span></button>
+          <button class="cat-item" data-filter="创作者访谈" type="button"><strong>创作者访谈</strong><span>导演与摄影方法</span></button>
+        </div>
+        <div class="no-result" id="noResult">没有匹配的片源，试试切换到「全部片源」或更换分类。</div>
+      </section>
+
+      <!-- 5. 深度解析 -->
+      <section class="section" id="analysis">
+        <div class="section-head">
+          <h2 class="section-title">深度解析<small>类型差异与判断维度</small></h2>
+        </div>
+        <article class="article">
+          <p>在<strong>黄金仓库永久免费</strong>的片源结构里，犯罪片与谍战剧经常被放在一起讨论，但两者的观看体验差别很大。理解这些差别，能更准确地判断一部作品是否适合自己当下投入时间。</p>
+
+          <h3>犯罪片与谍战剧的叙事重心不同</h3>
+          <p>犯罪片的重心是<strong>调查与证据</strong>，观众跟随角色逐步接近事实，满足感来自信息拼合。谍战剧的重心则是<strong>立场与信任</strong>，观众往往比角色知道得更多，紧张感来自人物之间的误判。前者适合分段观看，后者更适合连续追看，因为人物关系的建立依赖前后呼应。</p>
+          <ul>
+            <li><b>寒夜档案</b>属于典型调查结构，前六集铺线索，后半段转入庭审，信息回收比较完整。</li>
+            <li><b>雾港密电</b>的多线并行需要记忆人物阵营，中断太久容易丢失对应关系。</li>
+            <li><b>双面棋局</b>前八集节奏偏慢，但伏笔密度高，跳过会削弱后面反转的说服力。</li>
+          </ul>
+
+          <h3>纪实纪录的判断标准看来源与拍摄距离</h3>
+          <p>纪实的可信度主要取决于两点：信息来源是否标注清楚，以及镜头与拍摄对象的距离是否足够近。《夜班巡警》属于近距离跟拍，几乎没有旁白，判断空间留给观众；而部分真实案件复盘类作品会大量使用资料画面，信息密度高但现场感弱。选择时可以先看条目页是否标注拍摄周期与信息年份，这往往比评分更能说明问题。</p>
+
+          <h3>经典修复要区分「修复」与「重制」</h3>
+          <p>修复通常指清洁胶片、扫描、色彩校正，尽量还原原始质感；重制则可能调整画幅、重配音轨甚至补拍。仓库内条目会分别标注，例如《旧城十二时》属于修复并补回删减镜头，画幅保持原始比例；部分作品则标注为重制版，观看前建议先确认，避免与记忆中的版本产生偏差。</p>
+
+          <h3>动画短片与访谈适合作为补充</h3>
+          <p>动画短片单条时长多在 8—20 分钟，适合在看完一部长片后换换节奏，也能观察叙事在极短时长内如何成立。创作者访谈则是理解正片制作选择的有效途径，尤其是摄影与布光类内容，看完再回看夜戏段落，注意到的细节会明显增加。</p>
+        </article>
+      </section>
+
+      <!-- 6. 观看指南 -->
+      <section class="section" id="guide">
+        <div class="section-head">
+          <h2 class="section-title">观看指南<small>按什么顺序看，怎么判断值不值得投入</small></h2>
+        </div>
+        <div class="steps">
+          <div class="step">
+            <div class="step-no">1</div>
+            <div><h4>先定类型，再定长度</h4><p>时间有限时优先选 6—12 集的短剧或单部影片；准备连续追看再进入 24 集以上的长剧，避免中途搁置。</p></div>
+          </div>
+          <div class="step">
+            <div class="step-no">2</div>
+            <div><h4>看条目页的三项标注</h4><p>清晰度、字幕状态、是否修复版。字幕未完成的条目会显示进度，修复版则注明画幅与片长变化。</p></div>
+          </div>
+          <div class="step">
+            <div class="step-no">3</div>
+            <div><h4>用前两集判断叙事密度</h4><p>犯罪片看线索是否可追踪，谍战剧看人物关系是否立得住。两集后仍无法复述主要冲突，通常说明不适合当前状态。</p></div>
+          </div>
+          <div class="step">
+            <div class="step-no">4</div>
+            <div><h4>同类条目横向比较</h4><p>同类型挑两部对比开场十分钟的信息量，比单看评分更能判断自己的偏好，也更省时间。</p></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. FAQ -->
+      <section class="section" id="faq">
+        <div class="section-head">
+          <h2 class="section-title">常见问答<small>关于片源与类型的 6 个常见问题</small></h2>
+        </div>
+        <div class="faq">
+          <details open>
+            <summary>黄金仓库永久免费里的片源一般多久更新一次？</summary>
+            <div class="faq-body">常规更新集中在每周二与周五，单次新增约 6—18 部；修复版与字幕校对不固定，完成一批即上线，公告条会同步提示本周新增数量。</div>
+          </details>
+          <details>
+            <summary>犯罪片和谍战剧的主要区别是什么？</summary>
+            <div class="faq-body">犯罪片以调查、证据与庭审推进，观众获得的是信息拼合的满足感；谍战剧以立场、身份与信任关系推进，紧张感来自人物误判。前者适合分段观看，后者更适合连续追看。</div>
+          </details>
+          <details>
+            <summary>第一次接触这个片库，从哪部开始看比较好？</summary>
+            <div class="faq-body">建议从《寒夜档案》入手，12 集篇幅适中、结构完整，能较快建立对选片标准的判断。若偏好长剧，可接着看《双面棋局》，但需要预留连续观看时间。</div>
+          </details>
+          <details>
+            <summary>4K 修复版和原版在观看上有什么差别？</summary>
+            <div class="faq-body">修复版通常提升分辨率与色彩稳定性，并保留原始颗粒感；部分条目会补回删减镜头，片长因此变化。条目页会标注片长与画幅，观看前可先确认。</div>
+          </details>
+          <details>
+            <summary>纪实纪录类作品怎么判断可信度？</summary>
+            <div class="faq-body">先看是否标注信息来源与拍摄周期，再看镜头与拍摄对象的距离。近距离跟拍、少旁白的作品通常现场感更强；大量使用资料画面的复盘类作品信息密度高，但需要自行交叉核对。</div>
+          </details>
+          <details>
+            <summary>动画短片和创作者访谈适合什么场景看？</summary>
+            <div class="faq-body">动画短片单条 8—20 分钟，适合作为长片之间的过渡；创作者访谈适合在看完正片后补充制作背景，尤其是摄影与布光类内容，回看正片时能注意到更多细节。</div>
+          </details>
+        </div>
+      </section>
+
+      <!-- 8. 用户评论 -->
+      <section class="section" id="comments">
+        <div class="section-head">
+          <h2 class="section-title">观众评论<small>16 条来自片源条目的真实讨论</small></h2>
+        </div>
+        <div class="comments">
+          <div class="comment"><div class="comment-head"><span class="comment-user"><span class="avatar">林</span>林间慢跑</span><span class="comment-time">11-29</span></div><p><b>寒夜档案</b>的庭审段落比预想扎实，证据链基本能自洽，就是第 10 集节奏稍拖。</p></div>
+          <div class="comment"><div class="comment-head"><span class="comment-user"><span class="avatar">周</span>周末不加班</span><span class="comment-time">11-29</span></div><p><b>雾港密电</b>的 4K 版确实好很多，暗部细节出来了，之前 1080P 夜戏几乎看不清人脸。</p></div>
+          <div class="comment"><div class="comment-head"><span class="comment-user"><span class="avatar">陈</span>陈小满</span><span class="comment-time">11-28</span></div><p>《夜班巡警》没旁白这点很加分，但也因此有点闷，看到第二集才进入状态。</p></div>
+          <div class="comment"><div class="comment-head"><span class="comment-user"><span class="avatar">赵</span>赵四页</span><span class="comment-time">11-28</span></div><p><b>旧城十二时</b>补回的两段镜头很关键，人物动机清楚多了，修复版值得重看一遍。</p></div>
+          <div class="comment"><div class="comment-head"><span class="comment-user"><span class="avatar">吴</span>吴桐</span><span class="comment-time">11-28</span></div><p>《第七号证人》字幕校对后术语顺了不少，之前有几处译名容易误导。</p></div>
+          <div class="comment"><div class="comment-head"><span class="comment-user"><span class="avatar">郑</span>郑一鸣</span><span class="comment-time">11-27</span></div><p><b>双面棋局</b>前八集真的慢，但第九集之后每集都在翻立场，坚持下来是值得的。</p></div>
+          <div class="comment"><div class="comment-head"><span class="comment-user"><span class="avatar">孙</span>孙屿</span><span class="comment-time">11-27</span></div><p>《纸灯》十四分钟看完有点意犹未尽，分镜稿放出来之后更能理解结尾那个长镜头。</p></div>
+          <div class="comment"><div class="comment-head"><span class="comment-user"><span class="avatar">何</span>何似在人间</span><span class="comment-time">11-27</span></div><p><b>南码头的规矩</b>重点居然在谈判桌，打戏不多但张力够，第 9 集反复看了两遍。</p></div>
+          <div class="comment"><div class="comment-head"><span class="comment-user"><span class="avatar">高</span>高桥凉介</span><span class="comment-time">11-26</span></div><p>《镜头背后》的灯光清单很实用，对照夜戏看能明显看出主光位置。</p></div>
+          <div class="comment"><div class="comment-head"><span class="comment-user"><span class="avatar">李</span>李默</span><span class="comment-time">11-26</span></div><p>冬夜谍战单元收录得还行，但个别条目其实不太算谍战，建议后面再筛一次。</p></div>
+          <div class="comment"><div class="comment-head"><span class="comment-user"><span class="avatar">许</span>许清和</span><span class="comment-time">11-26</span></div><p><b>寒夜档案</b>和《第七号证人》对比看挺有意思，一个讲调查一个讲庭审，正好互补。</p></div>
+          <div class="comment"><div class="comment-head"><span class="comment-user"><span class="avatar">冯</span>冯小北</span><span class="comment-time">11-25</span></div><p>犯罪纪实片单里标注信息年份这点做得好，至少知道该不该再去核对。</p></div>
+          <div class="comment"><div class="comment-head"><span class="comment-user"><span class="avatar">韩</span>韩青</span><span class="comment-time">11-25</span></div><p>《雾港密电》人物太多，看了一半还得回头翻关系，建议做个阵营图。</p></div>
+          <div class="comment"><div class="comment-head"><span class="comment-user"><span class="avatar">曹</span>曹野</span><span class="comment-time">11-25</span></div><p>修复区这批 1950 年代的作品画质超出预期，颗粒保留得比较克制。</p></div>
+          <div class="comment"><div class="comment-head"><span class="comment-user"><span class="avatar">邓</span>邓知白</span><span class="comment-time">11-24</span></div><p>《双面棋局》伏笔梳理长文很有用，41 处呼应点我数了半天没数全。</p></div>
+          <div class="comment"><div class="comment-head"><span class="comment-user"><span class="avatar">沈</span>沈砚</span><span class="comment-time">11-24</span></div><p>动画短片这块希望再多一些，现在偏少，看完《纸灯》想找同类型的不太容易。</p></div>
+        </div>
+      </section>
+
+      <!-- 9. 相关资讯 -->
+      <section class="section" id="news">
+        <div class="section-head">
+          <h2 class="section-title">相关资讯<small>片源、类型与规则的具体动态</small></h2>
+        </div>
+        <div class="news-list">
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/zixun-dangan01/600/400" width="600" height="400" loading="lazy" alt="犯罪档案类片源新增资讯配图">
+            <div class="news-body">
+              <div class="news-date">2026-11-29</div>
+              <h4>犯罪档案区新增 9 部真实案件纪录片</h4>
+              <p>本批条目均标注信息来源与案件年份，其中 4 部为近距离跟拍，可在条目页直接查看拍摄周期。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/zixun-diezhan02/600/400" width="600" height="400" loading="lazy" alt="冬夜谍战单元专题上线配图">
+            <div class="news-body">
+              <div class="news-date">2026-11-26</div>
+              <h4>冬夜谍战单元上线，收录 18 部冬季背景长剧</h4>
+              <p>专题按年代与集数分组，支持筛选 24 集以下短剧，方便先小体量试看再决定是否追长剧。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/zixun-xiufu03/600/400" width="600" height="400" loading="lazy" alt="经典修复批次完成资讯配图">
+            <div class="news-body">
+              <div class="news-date">2026-11-25</div>
+              <h4>经典修复本月第 6 批完成，含 4 部 1950—1970 年代作品</h4>
+              <p>本批全部为胶片 4K 扫描，保留原始画幅，其中《旧城十二时》补回两段删减镜头，片长增加 6 分钟。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/zixun-zimu04/600/400" width="600" height="400" loading="lazy" alt="法庭剧字幕校对完成资讯配图">
+            <div class="news-body">
+              <div class="news-date">2026-11-24</div>
+              <h4>《第七号证人》前 8 集字幕校对完成，修正 23 处术语</h4>
+              <p>校对重点在证据规则与交叉询问相关表述，避免因译名差异造成对庭审流程的误解。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/zixun-donghua05/600/400" width="600" height="400" loading="lazy" alt="动画短片分镜稿上线资讯配图">
+            <div class="news-body">
+              <div class="news-date">2026-11-27</div>
+              <h4>《纸灯》分镜稿 12 张上线，附创作者手绘说明</h4>
+              <p>分镜稿按镜头顺序排列，可对照正片结尾长镜头查看，说明文字交代了三次修改的原因。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/zixun-fubi06/600/400" width="600" height="400" loading="lazy" alt="双面棋局伏笔梳理长文配图">
+            <div class="news-body">
+              <div class="news-date">2026-11-27</div>
+              <h4>《双面棋局》伏笔梳理长文上线，标注 41 处呼应点</h4>
+              <p>长文按集数排列，重点解释第 9 集后立场翻转的前置铺垫，适合二刷时对照查看。</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 10. 相关推荐 -->
+      <section class="section" id="related">
+        <div class="section-head">
+          <h2 class="section-title">相关推荐<small>延伸方向与具体条目</small></h2>
+        </div>
+        <div class="rel-grid">
+          <a class="rel-tag" href="#featured">多线叙事谍战剧 <b>12</b></a>
+          <a class="rel-tag" href="#featured">庭审与证据链题材 <b>9</b></a>
+          <a class="rel-tag" href="#featured">城市跟拍纪录片 <b>15</b></a>
+          <a class="rel-tag" href="#featured">黑白胶片修复 <b>22</b></a>
+          <a class="rel-tag" href="#featured">实验手绘动画 <b>8</b></a>
+          <a class="rel-tag" href="#featured">夜间布光访谈 <b>6</b></a>
+          <a class="rel-tag" href="#featured">帮派规矩题材 <b>11</b></a>
+          <a class="rel-tag" href="#featured">真实案件复盘 <b>17</b></a>
+        </div>
+      </section>
+
+      <!-- 11. 补充板块：热门榜单 -->
+      <section class="section" id="ranking">
+        <div class="section-head">
+          <h2 class="section-title">本周热门榜单<small>按条目页访问与收藏综合排序</small></h2>
+        </div>
+        <div class="rank-list">
+          <div class="rank-item"><span class="rank-no">1</span><div class="rank-main"><b>寒夜档案</b><span>犯罪档案 · 12 集全 · 庭审线讨论度高</span></div><span class="rank-score">9.1</span></div>
+          <div class="rank-item"><span class="rank-no">2</span><div class="rank-main"><b>双面棋局</b><span>谍战单元 · 28 集全 · 伏笔梳理长文带动</span></div><span class="rank-score">9.0</span></div>
+          <div class="rank-item"><span class="rank-no">3</span><div class="rank-main"><b>雾港密电</b><span>谍战单元 · 4K 修复版替换后访问上升</span></div><span class="rank-score">8.8</span></div>
+          <div class="rank-item"><span class="rank-no">4</span><div class="rank-main"><b>旧城十二时</b><span>经典修复 · 补回删减镜头后重看人数增加</span></div><span class="rank-score">9.3</span></div>
+          <div class="rank-item"><span class="rank-no">5</span><div class="rank-main"><b>第七号证人</b><span>法庭与律政 · 字幕校对完成 · 术语修正</span></div><span class="rank-score">8.7</span></div>
+          <div class="rank-item"><span class="rank-no">6</span><div class="rank-main"><b>夜班巡警</b><span>纪实纪录 · 第 3 集解说音轨上线</span></div><span class="rank-score">8.9</span></div>
+          <div class="rank-item"><span class="rank-no">7</span><div class="rank-main"><b>南码头的规矩</b><span>黑帮年代剧 · 第 9 集注释版带动回看</span></div><span class="rank-score">8.5</span></div>
+          <div class="rank-item"><span class="rank-no">8</span><div class="rank-main"><b>纸灯</b><span>动画短片 · 分镜稿上线 · 收藏量上升</span></div><span class="rank-score">8.6</span></div>
+        </div>
+      </section>
+
+    </div>
+
+    <!-- 右辅助栏 -->
+    <aside class="col-right" aria-label="辅助信息">
+      <div class="right-section">
+        <div class="panel">
+          <div class="panel-head">热门条目 <em>实时</em></div>
+          <div class="right-list">
+            <a href="#featured">寒夜档案 <span>9.1</span></a>
+            <a href="#featured">双面棋局 <span>9.0</span></a>
+            <a href="#featured">雾港密电 <span>8.8</span></a>
+            <a href="#featured">旧城十二时 <span>9.3</span></a>
+            <a href="#featured">第七号证人 <span>8.7</span></a>
+            <a href="#featured">夜班巡警 <span>8.9</span></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="right-section">
+        <div class="panel">
+          <div class="panel-head">入库时间线 <em>11 月</em></div>
+          <div class="timeline">
+            <div class="tl-item"><time>11-29</time><b>寒夜档案 完结</b><span>第 12 集上线，字幕同步</span></div>
+            <div class="tl-item"><time>11-28</time><b>旧城十二时 补档</b><span>补回 6 分钟删减镜头</span></div>
+            <div class="tl-item"><time>11-26</time><b>冬夜谍战单元</b><span>18 部冬季背景长剧</span></div>
+            <div class="tl-item"><time>11-25</time><b>修复第 6 批</b><span>4 部 1950—1970 年代作品</span></div>
+            <div class="tl-item"><time>11-24</time><b>字幕校对完成</b><span>第七号证人前 8 集</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="right-section">
+        <div class="panel">
+          <div class="panel-head">条目可信度分层</div>
+          <div class="trust">
+            <div class="trust-item"><strong>486</strong><span>标注来源</span></div>
+            <div class="trust-item"><strong>216</strong><span>4K 修复</span></div>
+            <div class="trust-item"><strong>312</strong><span>字幕完整</span></div>
+            <div class="trust-item"><strong>174</strong><span>短片条目</span></div>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+  </div>
+</main>
+
+<!-- 页尾 -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">
+          <svg class="brand-mark" viewBox="0 0 40 40" role="img" aria-label="黄金仓库标志">
+            <rect x="2" y="2" width="36" height="36" rx="9" fill="#161a24" stroke="#c9952b" stroke-width="1.6"/>
+            <path d="M11 27V15l9-5 9 5v12" fill="none" stroke="#e8b64c" stroke-width="1.8" stroke-linejoin="round"/>
+            <path d="M15 27v-7h10v7" fill="none" stroke="#e8b64c" stroke-width="1.6"/>
+            <circle cx="20" cy="16.5" r="2.1" fill="#e8b64c"/>
+          </svg>
+          <span class="brand-name">黄金仓库永久免费</span>
+        </div>
+        <p class="footer-desc">按类型归档的影像片库，覆盖犯罪片、谍战剧、纪实纪录、经典修复与动画短片，条目标注清晰度、字幕与修复状态。</p>
+      </div>
+      <div class="footer-col">
+        <h5>类型分区</h5>
+        <a href="#categories">犯罪档案</a>
+        <a href="#categories">谍战单元</a>
+        <a href="#categories">纪实纪录</a>
+        <a href="#categories">经典修复</a>
+        <a href="#categories">动画短片</a>
+      </div>
+      <div class="footer-col">
+        <h5>浏览入口</h5>
+        <a href="#featured">精选片源</a>
+        <a href="#updates">最新更新</a>
+        <a href="#ranking">热门榜单</a>
+        <a href="#related">相关推荐</a>
+        <a href="#guide">观看指南</a>
+      </div>
+      <div class="footer-col">
+        <h5>帮助与说明</h5>
+        <a href="#faq">常见问答</a>
+        <a href="#analysis">深度解析</a>
+        <a href="#comments">观众评论</a>
+        <a href="#news">相关资讯</a>
+        <a href="#overview">仓库概览</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>本站为独立影像归档与内容整理站点，条目信息以片源标注为准；评分、热度为社区综合示例数据。</span>
+      <span class="legal">© 2026 黄金仓库永久免费 · 内容整理与展示</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  // 移动端菜单
+  var menuBtn = document.getElementById('menuBtn');
+  var mobileNav = document.getElementById('mobileNav');
+  if(menuBtn && mobileNav){
+    menuBtn.addEventListener('click', function(){
+      var open = mobileNav.classList.toggle('open');
+      menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    mobileNav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A'){
+        mobileNav.classList.remove('open');
+        menuBtn.setAttribute('aria-expanded','false');
+      }
+    });
+  }
+
+  // 分类筛选
+  var catButtons = Array.prototype.slice.call(document.querySelectorAll('.cat-item'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#featuredGrid .card'));
+  var filterHint = document.getElementById('filterHint');
+  var noResult = document.getElementById('noResult');
+
+  function applyFilter(cat){
+    var visible = 0;
+    cards.forEach(function(card){
+      var match = (cat === 'all') || (card.getAttribute('data-cat') === cat);
+      card.style.display = match ? '' : 'none';
+      if(match) visible++;
+    });
+    if(filterHint){
+      filterHint.innerHTML = '当前显示 <b>' + visible + '</b> 部精选条目' +
+        (cat === 'all' ? '，可按类型点击筛选。' : '，筛选类型：<b>' + cat + '</b>。');
+    }
+    if(noResult){ noResult.style.display = visible === 0 ? 'block' : 'none'; }
+  }
+
+  catButtons.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      catButtons.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      applyFilter(btn.getAttribute('data-filter'));
+    });
+  });
+
+  // 搜索过滤（片名 + 类型 + 标签）
+  var searchInput = document.getElementById('searchInput');
+  if(searchInput){
+    searchInput.addEventListener('input', function(){
+      var q = this.value.trim().toLowerCase();
+      var visible = 0;
+      cards.forEach(function(card){
+        var text = (card.getAttribute('data-keyword') || '') + ' ' + card.textContent.toLowerCase();
+        var match = !q || text.indexOf(q) !== -1;
+        card.style.display = match ? '' : 'none';
+        if(match) visible++;
+      });
+      if(filterHint){
+        filterHint.innerHTML = q
+          ? '搜索“<b>' + q + '</b>”匹配 <b>' + visible + '</b> 部精选条目。'
+          : '当前显示全部 <b>' + cards.length + '</b> 部精选条目，可按类型点击筛选。';
+      }
+      if(noResult){ noResult.style.display = visible === 0 ? 'block' : 'none'; }
+      // 重置分类激活态
+      if(q){
+        catButtons.forEach(function(b){ b.classList.remove('active'); });
+      }
+    });
+  }
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  if(toTop){
+    window.addEventListener('scroll', function(){
+      if(window.scrollY > 600){ toTop.classList.add('show'); }
+      else { toTop.classList.remove('show'); }
+    }, {passive:true});
+    toTop.addEventListener('click', function(){
+      window.scrollTo({top:0, behavior:'smooth'});
+    });
+  }
+})();
+</script>
+</body>
+                                                                </html>
